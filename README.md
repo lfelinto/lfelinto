@@ -6,7 +6,7 @@ Antes, trabalhei com deep learning sobre imagens de radar SAR, na detecção de 
 
 Bacharel em Ciência da Computação.
 
-**Stack:** Python, PyTorch, SQL · vLLM, LiteLLM, LangGraph, MCP · PostgreSQL (pgvector, PostGIS), Elasticsearch · Docker, Kubernetes (Rancher), CI/CD · FastAPI · visão computacional · C/C++
+**Stack:** Python · agentes de LLM (LangGraph, MCP) · RAG (pgvector, Elasticsearch) · evals · vLLM, LiteLLM · PyTorch e visão computacional · PostgreSQL (PostGIS), SQL · Docker, Kubernetes (Rancher), CI/CD · FastAPI · C/C++
 
 ## Projeto público
 
